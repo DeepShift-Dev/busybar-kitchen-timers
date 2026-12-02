@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "names": {
+      "type": "string",
+      "label": "Your own timers",
+      "description": "Names separated by commas, each with its minutes if you like. Example: Lasagne 45, Soup 20, Porridge. A name of the app's own, such as Eggs 6, changes its time.",
+      "max_length": 120,
+      "default": ""
+    },
+    "follow": {
+      "type": "boolean",
+      "label": "Jump to next",
+      "description": "After 20 seconds untouched, the front shows the timer that finishes next, unless the one in front is counting.",
+      "default": true
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Button sounds, and a soft note when the wheel reaches a time's limit. The alarm bell always rings, at the bar's own volume.",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}
